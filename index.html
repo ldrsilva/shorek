@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>$SHOREK — Ogre Coin of the Robinhood Chain</title>
+<meta name="description" content="$SHOREK: the memecoin of Shorek, the ogre who is all, layers, on the Robinhood Chain.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="swamp-fog"></div>
+<div class="blob blob-a"></div>
+<div class="blob blob-b"></div>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="#top" class="brand">
+      <img src="assets/logo.png" alt="Shorek logo" class="brand-logo">
+    </a>
+    <nav class="nav-links">
+      <a href="#sobre">Lore</a>
+      <a href="#comprar">Buy</a>
+      <a href="#roadmap">Roadmap</a>
+    </nav>
+    <a href="#comprar" class="btn btn-primary nav-cta">Buy $SHOREK</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section id="top" class="hero">
+    <div class="hero-bg" style="background-image: url('assets/mascot-forest.jpg');"></div>
+    <div class="hero-scrim"></div>
+
+    <div class="container hero-inner">
+      <p class="eyebrow reveal">now living on the Robinhood Chain</p>
+      <img src="assets/logo.png" alt="$SHOREK" class="hero-title-img reveal float-slow">
+      <p class="hero-sub reveal">It's all, layers. The most based ogre on the chain, living in the swamp, eating paper hands for breakfast.</p>
+      <div class="hero-actions reveal">
+        <a href="#comprar" class="btn btn-primary">Buy $SHOREK</a>
+        <a href="#" class="btn btn-outline">X / Twitter</a>
+      </div>
+    </div>
+
+    <a href="#stats" class="scroll-cue" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- FLOATING STATS STRIP (overlaps hero) -->
+  <section id="stats" class="stats-strip">
+    <div class="container stats-inner">
+      <div class="stat-chip reveal" data-reveal="up">
+        <span class="stat-value">$SHOREK</span>
+        <span class="stat-label">Ticker</span>
+      </div>
+      <div class="stat-chip reveal" data-reveal="up" style="--d:0.05s">
+        <span class="stat-value">1,000,000,000</span>
+        <span class="stat-label">Supply</span>
+      </div>
+      <div class="stat-chip reveal" data-reveal="up" style="--d:0.1s">
+        <span class="stat-value">0%</span>
+        <span class="stat-label">Tax</span>
+      </div>
+      <div class="stat-chip reveal" data-reveal="up" style="--d:0.15s">
+        <span class="stat-value">100%</span>
+        <span class="stat-label">LP Burned 🔥</span>
+      </div>
+      <div class="stat-chip reveal" data-reveal="up" style="--d:0.2s">
+        <span class="stat-value">Renounced</span>
+        <span class="stat-label">Contract</span>
+      </div>
+      <div class="ca-box reveal" data-reveal="up" style="--d:0.25s">
+        <span class="ca-label">CA:</span>
+        <code class="ca-value" id="ca-value">coming soon</code>
+        <button class="btn btn-copy" id="copy-btn" type="button">copy</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="ticker-strip">
+    <div class="ticker-track">
+      <span>$SHOREK IS ALL, LAYERS</span>
+      <span>WE ARE ALL OGRES NOW</span>
+      <span>ROBINHOOD CHAIN</span>
+      <span>PAPER HANDS BEWARE</span>
+      <span>$SHOREK IS ALL, LAYERS</span>
+      <span>WE ARE ALL OGRES NOW</span>
+      <span>ROBINHOOD CHAIN</span>
+      <span>PAPER HANDS BEWARE</span>
+    </div>
+  </div>
+
+  <!-- LORE — zigzag -->
+  <section id="sobre" class="section lore">
+    <div class="container">
+      <h2 class="section-title reveal">The Lore of Shorek</h2>
+
+      <div class="zigzag-row reveal" data-reveal="left">
+        <div class="zigzag-media" style="background-image: url('assets/swamp-house.jpg');"></div>
+        <div class="zigzag-text">
+          <h3>🏚️ The Swamp</h3>
+          <p>Born in a swamp far from the regulators, far from the banks, far from anyone who wants to take Shorek out of his home. Nobody peels a single layer off here.</p>
+        </div>
+      </div>
+
+      <div class="zigzag-row reverse reveal" data-reveal="right">
+        <div class="zigzag-media" style="background-image: url('assets/mascot-clean.png'); background-color: var(--swamp-800);"></div>
+        <div class="zigzag-text">
+          <h3>🧅 Layers</h3>
+          <p>Ogres have layers. Onions have layers. $SHOREK's chart has layers too — it only goes up, never peels back down.</p>
+        </div>
+      </div>
+
+      <div class="zigzag-row reveal" data-reveal="left">
+        <div class="zigzag-media" style="background-image: url('assets/extra.jpg');"></div>
+        <div class="zigzag-text">
+          <h3>🤝 Community</h3>
+          <p>No VCs, no hidden presale. Just ogres, talking donkeys, and paper hands turning into swamp fertilizer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO BUY — timeline -->
+  <section id="comprar" class="section how-to-buy">
+    <div class="container">
+      <h2 class="section-title reveal">How to Buy</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal" data-reveal="left">
+          <span class="step-number">1</span>
+          <div class="timeline-card">
+            <h3>Create a wallet</h3>
+            <p>Download a wallet compatible with the Robinhood Chain and guard your seed phrase like Shorek guards his swamp.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal" data-reveal="right">
+          <span class="step-number">2</span>
+          <div class="timeline-card">
+            <h3>Buy the native coin</h3>
+            <p>Fund your wallet to cover network fees and make the swap.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal" data-reveal="left">
+          <span class="step-number">3</span>
+          <div class="timeline-card">
+            <h3>Connect to the DEX</h3>
+            <p>Head to the Robinhood Chain's decentralized exchange and connect your wallet.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal" data-reveal="right">
+          <span class="step-number">4</span>
+          <div class="timeline-card">
+            <h3>Swap for $SHOREK</h3>
+            <p>Paste the contract address (CA), confirm the swap, and become an official citizen of the swamp.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP — horizontal scroll -->
+  <section id="roadmap" class="section roadmap">
+    <div class="container">
+      <h2 class="section-title reveal">Roadmap (no Lambo promises)</h2>
+    </div>
+    <div class="roadmap-scroller">
+      <div class="roadmap-phase reveal" data-reveal="up">
+        <span class="phase-tag">Phase 1</span>
+        <h3>Swamp</h3>
+        <p>Website, community, memes, first harvest of paper hands.</p>
+      </div>
+      <div class="roadmap-phase reveal" data-reveal="up" style="--d:0.08s">
+        <span class="phase-tag">Phase 2</span>
+        <h3>Forest</h3>
+        <p>DEX listing, partnerships with fellow ogres of the crypto space.</p>
+      </div>
+      <div class="roadmap-phase reveal" data-reveal="up" style="--d:0.16s">
+        <span class="phase-tag">Phase 3</span>
+        <h3>Castle</h3>
+        <p>CEX listings and total dominance across the Robinhood Chain.</p>
+      </div>
+      <div class="roadmap-phase reveal" data-reveal="up" style="--d:0.24s">
+        <span class="phase-tag">Phase 4</span>
+        <h3>It's all, layers</h3>
+        <p>Whatever comes next is lore that hasn't been written yet.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <img src="assets/logo.png" alt="Shorek" class="footer-logo">
+    <div class="footer-links">
+      <a href="#">X / Twitter</a>
+      <a href="#">Dexscreener</a>
+    </div>
+    <p class="disclaimer">$SHOREK is a memecoin with no utility value or expectation of financial profit. Not financial advice. Do your own research (DYOR) and never invest more than you can afford to lose.</p>
+  </div>
+</footer>
+
+<a href="#comprar" class="fab-buy" id="fab-buy" aria-label="Buy $SHOREK">Buy $SHOREK</a>
+
+<script src="script.js"></script>
+</body>
+</html>
